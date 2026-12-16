@@ -1,0 +1,16 @@
+{
+  "name": "alto-api",
+  "version": "1.0.0",
+  "description": "API REST propia de ALTO (rooftop mediterráneo en Lima) para el examen final de Aplicaciones Móviles para Android - ISIL",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.13.1"
+  }
+}
